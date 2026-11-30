@@ -40,5 +40,6 @@ Walls are Hard (+4):
 Muzak (+2)
 
 Great Graphics (+3)
+
 ---
 
