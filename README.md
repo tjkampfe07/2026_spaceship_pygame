@@ -5,7 +5,7 @@ this is a github repo for ew200
 This is a space invaders esc inspired game built off of the tank lab where the objective is to survive as long as possible and get the high score. As you play every 2 seconds a new asteroid is added and every 20 seconds the asteroids x and y speed up. Do your best to dodge as many asteroids as possible and break the all time high score!
 
 ### This is a screenshot from the actual game:
-![screenshot of game](gameimage.png)
+![screenshot of game]("C:\Users\m293330\Documents\EW200_AY27\Final_Project\gameimage.png")
 
 ### How to Play:
 1. Clone this repositiory
