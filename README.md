@@ -11,7 +11,7 @@ This is a space invaders esc inspired game where the objective is to survive as 
 1. Clone this repositiory
 2. Install `pygame-ce` with `pip install pygame-ce`
 3. Run game.py, `python3 game.py`
-4. Use 'WASD' to move spaceship and 'Space' to shoot missles
+4. Use `WASD` to move spaceship and `Space` to shoot missles
 5. Survive as long as you can and score as many points as you can
 
 ### Points
