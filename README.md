@@ -5,7 +5,7 @@ this is a github repo for ew200
 this is a space invaders esc game where you survive in space dodging asteroids
 
 ### This is a screenshot from the actual game:
-![screenshot of game](spaceship_screen.png)
+![screenshot of game](gameimage.png)
 
 ### How to Play:
 1. Clone this repositiory
