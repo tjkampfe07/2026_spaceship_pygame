@@ -58,7 +58,7 @@ Muzak (+2)
 Jumbotron Theme from Rec Room is playing in the background giving you the proper atmosphere you need
 
 Great Graphics (+3)
-The USS Enterprise Ship Sprite is changed ultimately depending on its current health with moving or getting hit by rocks/asteroids deducting lives and updating to a damaged ship with cracks until eventually it is destroyed
+The USS Enterprise Ship Sprite is changed to different paint ships ultimately depending on its current health with moving or getting hit by rocks/asteroids deducting lives and updating to a damaged ships with cracks until eventually it is destroyed
 
 ---
 
